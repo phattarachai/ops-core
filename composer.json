@@ -2,6 +2,7 @@
     "name": "phattarachai/ops-core",
     "description": "Framework-free core of the Ops monitoring suite: rollup math, latency histograms, alert rule evaluation and incident lifecycle.",
     "type": "library",
+    "abandoned": "phattarachai/ops-laravel",
     "license": "MIT",
     "keywords": [
         "ops",

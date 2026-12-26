@@ -7,6 +7,9 @@
 [![PHP Version](https://img.shields.io/packagist/dependency-v/phattarachai/ops-core/php?style=flat-square&label=php&logo=php&logoColor=white)](https://packagist.org/packages/phattarachai/ops-core)
 [![Total Downloads](https://img.shields.io/packagist/dt/phattarachai/ops-core.svg?style=flat-square)](https://packagist.org/packages/phattarachai/ops-core)
 
+> **This package has moved.** Its code now ships inside [`phattarachai/ops-laravel`](https://github.com/phattarachai/ops-laravel)
+> (v0.2.2 and later) under the same `Phattarachai\OpsCore` namespace. This repository is archived and gets no more releases.
+
 Framework-free core of the Ops monitoring suite: rollup math, latency histograms, alert rule evaluation and incident
 lifecycle. Pure PHP — no Laravel container, no service provider, nothing to register. The Laravel integration lives in
 [`phattarachai/ops-laravel`](https://github.com/phattarachai/ops-laravel).
